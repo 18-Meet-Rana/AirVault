@@ -1,0 +1,41 @@
+AirVault - Start the web applications
+====================================
+
+Run each application in its own Windows PowerShell terminal.
+Keep the terminal open while using the application.
+
+1. Public website
+----------------
+Commands:
+cd D:\AirVault\web\public-website
+npm run dev -- --host 0.0.0.0
+
+Open on your phone:
+http://172.20.10.3:5173/
+
+2. Customer portal
+------------------
+Commands:
+cd D:\AirVault\web\user-panel
+npm run dev -- --host 0.0.0.0
+
+Open on your phone:
+http://172.20.10.3:5174/
+
+3. Administration portal
+------------------------
+Commands:
+cd D:\AirVault\web\web-admin
+npm run dev -- --host 0.0.0.0
+
+Open on your phone:
+http://172.20.10.3:5175/
+
+Phone access notes
+------------------
+- Connect your phone and laptop to the same Wi-Fi network.
+- Use the laptop's current Wi-Fi IPv4 address in each URL. The current
+  address is 172.20.10.3; it can change when reconnecting to Wi-Fi.
+- To find the current address, run "ipconfig" on the laptop and look for
+  the IPv4 Address under the Wi-Fi adapter.
+- If prompted by Windows Firewall, allow Node.js on Private networks only.
